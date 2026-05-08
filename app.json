@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "PhantomTaskList",
+    "name": "Phantom Task List",
     "slug": "PhantomTaskList",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -19,14 +19,15 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.ken30.PhantomTaskList"
     },
     "web": {
       "output": "static",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router",
+      "expo-notifications",
       [
         "expo-splash-screen",
         {
@@ -38,11 +39,17 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+      "expo-font",
+      "@react-native-community/datetimepicker"
     ],
     "experiments": {
-      "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d63e53a9-3a03-41f9-ac06-b3b748f1a297"
+      }
     }
   }
 }

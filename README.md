@@ -1,50 +1,194 @@
-# Welcome to your Expo app 👋
+# 🎭 Phantom Task List
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Phantom Task List is a Persona 5 inspired productivity and task management application built with React Native and Expo.
 
-## Get started
+The application combines stylish Persona-themed visuals with practical productivity tools such as task scheduling, reminders, notifications, date management, and realtime mobile interactions.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+# 📱 Features
 
-2. Start the app
+## ✅ Task Management
 
-   ```bash
-   npx expo start
-   ```
+* Create new tasks
+* Edit task information
+* Delete tasks
+* Mark tasks as completed
+* Organize daily activities
 
-In the output, you'll find options to open the app in a
+## ⏰ Reminder & Notification System
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+* Local push notifications
+* Deadline reminders
+* Date and time scheduling
+* Task alert system
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 📍 Location Support
 
-## Get a fresh project
+* Location access using Expo Location
+* Location-aware utilities
+* Mobile permission handling
 
-When you're ready, run:
+## 🎨 Persona 5 Inspired UI
+
+* Persona-themed red and black interface
+* Stylized typography
+* Dynamic layouts
+* Modern mobile design
+* Animated and interactive components
+
+## 📱 Cross Platform Support
+
+* Android support
+* iOS support
+* Web support via Expo
+
+---
+
+# 🛠️ Tech Stack
+
+| Technology         | Usage                    |
+| ------------------ | ------------------------ |
+| React Native       | Mobile framework         |
+| Expo SDK 54        | Development platform     |
+| TypeScript         | Static typing            |
+| Expo Router        | File-based routing       |
+| React Navigation   | Navigation system        |
+| Async Storage      | Local data persistence   |
+| Expo Notifications | Reminder notifications   |
+| Expo Location      | GPS and location service |
+| Axios              | HTTP requests            |
+| Date-fns           | Date formatting          |
+
+
+# ⚙️ Installation
+
+## 1. Clone Repository
 
 ```bash
-npm run reset-project
+git clone <repository-url>
+cd PhantomTaskList
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 2. Install Dependencies
 
-## Learn more
+```bash
+npm install
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+## 3. Start Development Server
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npx expo start
+```
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+# ▶️ Running the Project
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Android
+
+```bash
+npx expo start --android
+```
+
+## iOS
+
+```bash
+npx expo start --ios
+```
+
+## Web
+
+```bash
+npx expo start --web
+```
+
+---
+
+# 📦 Build APK with EAS
+
+## Login to Expo
+
+```bash
+eas login
+```
+
+## Configure EAS
+
+```bash
+eas build:configure
+```
+
+## Build Android APK
+
+```bash
+eas build -p android --profile preview
+```
+
+---
+
+# 🔔 Notification System
+
+PhantomTaskList uses Expo Notifications to provide:
+
+* Task reminders
+* Scheduled alerts
+* Deadline notifications
+* Daily productivity reminders
+
+---
+
+# 🎨 Design Philosophy
+
+The application visual style is heavily inspired by Persona 5 UI design:
+
+* Sharp visual contrast
+* Red and black color identity
+* Aggressive typography
+* Skewed interface elements
+* Dynamic mobile presentation
+
+---
+
+# 📱 Main Functionalities
+
+* Add and manage tasks
+* Schedule reminders
+* Track deadlines
+* Manage task completion
+* Mobile notification support
+* Local storage persistence
+* Responsive mobile UI
+
+---
+
+# 🚧 Future Improvements
+
+* Cloud synchronization
+* Firebase backend integration
+* Multi-device sync
+* Calendar integration
+* Advanced productivity analytics
+* Task categorization system
+* Dark mode enhancements
+
+---
+
+# 👨‍💻 Developer Notes
+
+This project was developed using Expo Router and React Native with a focus on:
+
+* Mobile-first development
+* Modern TypeScript architecture
+* Reusable UI components
+* Clean navigation structure
+* Persona-inspired visual identity
+
+---
+
+# 📄 License
+
+This project is intended for educational and portfolio purposes.
+
+Persona-inspired visual concepts belong to ATLUS / SEGA.
